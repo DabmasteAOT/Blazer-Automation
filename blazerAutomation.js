@@ -35,23 +35,6 @@ function parseDDMMYY(dateStr) {
     return date;
   } throw new Error("Invalid Date Format: `${dateStr}`. Expected YYYY-MM-DD")
 }
-  
-//   const match = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/.exec(String(dateStr).trim());
-//   Logger.log(match)
-//   if (!match) {
-//     throw new Error('Invalid date format: `${dateStr}`. Expected DD/MM/YY');
-//   }  
-  
-//   const [day, month, year] = match.slice(1).map(Number);
-//   const fullYear = year < 100 ? 2000 + year: year;
-//   const date = new Date(fullYear, month - 1, day);
-
-//   if (date.getDate() !== day || date.getMonth() !== month - 1) {
-//       throw new Error('Invalid date: `${dateStr}` does not exist');
-//   }
-
-//   return date;
-// }
 
 /**
  * Calculates return date based on event date
